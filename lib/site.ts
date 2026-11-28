@@ -1,7 +1,7 @@
 export const site = {
   name: "TIVION Space International",
   shortName: "TIVION",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://tivion.space",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://www.tisi.space",
   description:
     "An end-to-end commercial space company for SAR payloads, satellite operations, space-air data services, and remote-sensing applications.",
   email: "tivionspace@outlook.com",
@@ -38,7 +38,7 @@ export const capabilities = [
     eyebrow: "Data resources",
     href: "/capabilities#space-air-data-services",
     summary:
-      "Remote-sensing data access and delivery built from owned constellation capacity, authorized partner satellites, historical archives, aerial remote sensing, and industry-ready data products.",
+      "Access SAR and other remote-sensing imagery through authorized data sources, historical archives, and complementary aerial imagery. Collection and delivery options depend on customer requirements, availability, and applicable licensing.",
     details: [
       "Multi-source satellite, archive, and aerial data access",
       "Custom remote-sensing data ordering and delivery",
