@@ -13,8 +13,8 @@ export const metadata: Metadata = {
 };
 
 const engagements = [
-  "Order space-air remote-sensing data",
-  "Host and manage satellite operations",
+  "Request SAR and remote-sensing imagery",
+  "Plan satellite operations and lifecycle support",
   "Develop SAR payloads and satellite systems",
   "Build a data product or delivery platform",
   "Process imagery into industry applications",
@@ -25,7 +25,7 @@ const principles = [
   "Customer-led mission definition",
   "Service culture with accountable delivery",
   "SAR payload and small-satellite engineering depth",
-  "Owned, authorized, archive, and aerial data sourcing",
+  "Authorized satellite data, historical archives, and aerial sources",
   "Cloud-based ordering, processing, and delivery workflows",
   "Industry applications for government and enterprise users",
 ];
@@ -112,7 +112,7 @@ export default function Home() {
           </div>
           <div className="grid items-center gap-5">
             <p className="max-w-xl text-sm font-medium uppercase tracking-[0.14em] text-white/70">
-              Earth intelligence, engineered end to end.
+              SAR remote sensing, satellite operations, and system development.
             </p>
           </div>
         </div>
