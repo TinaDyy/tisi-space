@@ -86,29 +86,13 @@ export function Footer() {
           <p className="py-1 text-sm text-black/55">{site.address}</p>
         </div>
         <div className="col-span-2">
-          <h2 className={columnTitle}>Mission Briefings</h2>
+          <h2 className={columnTitle}>Service Inquiries</h2>
           <p className="mb-4 text-sm text-black/55">
-            Occasional updates on missions, sensors, and Earth-intelligence programs.
+            Discuss your satellite imagery, mission operations, or system development requirements with TIVION.
           </p>
-          {/* Static for now — degrades to the contact page; wire to an API later. */}
-          <form action="/contact" method="GET" className="flex max-w-sm">
-            <label htmlFor="footer-email" className="sr-only">
-              Email address
-            </label>
-            <input
-              id="footer-email"
-              type="email"
-              name="email"
-              placeholder="Email address"
-              className="w-full border border-black px-4 py-2.5 text-sm text-black outline-none"
-            />
-            <button
-              type="submit"
-              className="border border-l-0 border-black bg-black px-4 text-xs font-black uppercase tracking-wider !text-white transition hover:bg-white hover:!text-black"
-            >
-              Notify&nbsp;Me
-            </button>
-          </form>
+          <Link href="/contact" className="inline-block border border-black bg-black px-4 py-3 text-xs font-black uppercase tracking-wider !text-white transition hover:bg-white hover:!text-black">
+            Discuss Your Requirements
+          </Link>
           {showFooterSocials ? (
             <>
               <h2 className={`${columnTitle} mb-3 mt-6`}>Connect</h2>
