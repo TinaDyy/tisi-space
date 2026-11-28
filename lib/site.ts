@@ -16,7 +16,7 @@ export const site = {
     facebook: process.env.NEXT_PUBLIC_FACEBOOK_URL || "",
   },
   cta: {
-    primary: "Discuss a Mission",
+    primary: "Request a Quote",
     requirements: "Discuss Your Requirements",
     capabilities: "Explore Capabilities",
     contact: "Contact Us",
@@ -53,7 +53,7 @@ export const capabilities = [
     eyebrow: "Operate the mission",
     href: "/capabilities#satellite-operations-management",
     summary:
-      "Trusted satellite hosting and lifecycle operations covering mission planning, in-orbit monitoring, telemetry and control coordination, calibration, reception, storage, and data management.",
+      "Satellite operations support covering mission planning, in-orbit monitoring, telemetry and control coordination, calibration, and data management. Service scope is defined around mission requirements and available operational resources.",
     details: [
       "Satellite lifecycle management and hosted operations",
       "In-orbit measurement, control, and operational monitoring",
@@ -68,7 +68,7 @@ export const capabilities = [
     eyebrow: "SAR payloads",
     href: "/capabilities#satellite-system-development",
     summary:
-      "Low-cost batch small-satellite and SAR payload development, testing, constellation architecture, ground-to-space system design, and remote-sensing application delivery.",
+      "Satellite system and SAR payload development support, from requirements definition and constellation planning to system architecture, integration, testing, and data delivery. Technical scope and feasibility are assessed for each program.",
     details: [
       "SAR payload research, development, integration, and testing",
       "Small-satellite system engineering and constellation planning",
