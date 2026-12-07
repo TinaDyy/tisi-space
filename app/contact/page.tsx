@@ -29,8 +29,9 @@ export default function ContactPage() {
                 Send the essentials.
               </h2>
               <p className="mt-4 max-w-sm leading-relaxed text-black/65">
-                Include the region, decision timeline, data need, and the
-                operational question you are trying to answer.
+                For an imagery quote, include your area of interest, collection dates,
+                preferred resolution, and required output if known. For operations
+                or system development, describe your mission and timeline.
               </p>
             </div>
             <dl className="mt-8 divide-y divide-black/20 border-y border-black/25 text-sm">
@@ -38,13 +39,13 @@ export default function ContactPage() {
                 <dt className="text-[10px] font-black uppercase tracking-[0.18em] text-black/50">
                   Email
                 </dt>
-                <dd className="text-black/70">{site.email}</dd>
+                <dd className="text-black/70"><a className="break-all underline underline-offset-4 hover:text-black" href={`mailto:${site.email}`}>{site.email}</a></dd>
               </div>
               <div className="grid gap-1 py-4">
                 <dt className="text-[10px] font-black uppercase tracking-[0.18em] text-black/50">
                   Phone
                 </dt>
-                <dd className="text-black/70">{site.phone}</dd>
+                <dd className="text-black/70"><a className="underline underline-offset-4 hover:text-black" href={`tel:+1${site.phone.replace(/\D/g, "")}`}>{site.phone}</a></dd>
               </div>
               <div className="grid gap-1 py-4">
                 <dt className="text-[10px] font-black uppercase tracking-[0.18em] text-black/50">
