@@ -8,7 +8,7 @@ import { capabilities, site, solutions, workflow } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Earth Intelligence Engineered End to End",
   description:
-    "TIVION Space International develops SAR payloads, manages satellite operations, and delivers space-air remote-sensing data services.",
+    "Explore SAR satellite imagery, remote-sensing data services, satellite operations support, and satellite system development with TIVION Space International.",
   alternates: { canonical: "/" },
 };
 
@@ -138,9 +138,10 @@ export default function Home() {
               Action
             </h2>
             <p className="mt-6 max-w-md text-lg leading-snug text-black/65">
-              Customers can engage TIVION for the complete chain: SAR payload
-              and satellite-system development, lifecycle operations, space-air
-              data services, processing, products, and application delivery.
+              TIVION helps customers define and source remote-sensing data,
+              plan satellite operations, and assess SAR payload and satellite-system
+              development requirements. Delivery scope depends on mission needs,
+              available resources, and applicable licensing.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <GradientPill href="/contact">{site.cta.primary}</GradientPill>
@@ -296,8 +297,8 @@ export default function Home() {
           <div>
             <SectionHeader
               eyebrow="Data delivery"
-              title="A data service platform for usable intelligence."
-              lead="Delivery can include secure catalogues, custom data ordering, APIs, downloadable imagery, processed products, industry reports, alerts, notifications, and operational dashboards."
+              title="Data delivery tailored to your requirements."
+              lead="Depending on the agreed service scope, delivery options may include imagery files, geospatial layers, analytical reports, or integration workflows. Ask us about available formats, licensing, and delivery timelines."
               className="mb-8"
             />
             <div className="flex flex-wrap gap-4">
@@ -305,7 +306,10 @@ export default function Home() {
               <GlassPill href="/contact">Plan a Workflow</GlassPill>
             </div>
           </div>
-          <DeliveryConsole />
+          <div>
+            <DeliveryConsole />
+            <p className="mt-3 text-xs text-black/60">Illustrative interface concept; not a live monitoring dashboard.</p>
+          </div>
         </div>
       </section>
 
