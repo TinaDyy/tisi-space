@@ -64,20 +64,25 @@ export function ContactForm() {
     if (Object.keys(nextErrors).length) return;
 
     setStatus("loading");
-    const response = await fetch("/api/contact", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(values),
-    });
-    const body = await response.json().catch(() => ({}));
-    if (response.ok) {
-      setStatus("success");
-      setValues(initialState);
-      setMessage("Your inquiry was sent. A mission team member will review the request and respond through the configured channel.");
-      return;
+    try {
+      const response = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(values),
+      });
+      const body = await response.json().catch(() => ({}));
+      if (response.ok) {
+        setStatus("success");
+        setValues(initialState);
+        setMessage("Your inquiry was sent. A mission team member will review the request and respond through the configured channel.");
+        return;
+      }
+      setStatus("error");
+      setMessage(body.error || "The inquiry could not be sent. Please try again or use the listed contact details.");
+    } catch {
+      setStatus("error");
+      setMessage("The connection was interrupted. Your details are still in the form. Please try again or use the listed contact details.");
     }
-    setStatus("error");
-    setMessage(body.error || "The inquiry could not be sent. Please try again or use the listed contact details.");
   }
 
   return (
