@@ -114,6 +114,9 @@ export default function Home() {
             <p className="max-w-xl text-sm font-medium uppercase tracking-[0.14em] text-white/70">
               SAR remote sensing, satellite operations, and system development.
             </p>
+            <div className="flex flex-wrap gap-4">
+              <GradientPill href="/contact">Request a Quote</GradientPill>
+            </div>
           </div>
         </div>
         <a
@@ -200,7 +203,7 @@ export default function Home() {
                   className="mt-5 h-64 border-t border-black bg-cover bg-center md:h-[420px]"
                   style={{ backgroundImage: `url(${image})` }}
                   role="img"
-                  aria-label={`${item.title} visual`}
+                  aria-label={`${item.title} illustrative image`}
                 />
               </article>
             );
